@@ -1,0 +1,4 @@
+﻿Yöntem,Adres,Durum,Gönderilen yetki başlığı,Server,Cache-Control,Pragma,Vary,X-Frame-Options,X-Content-Type-Options,Referrer-Policy,Cross-Origin-Opener-Policy
+Session,/session/api/protected,200,sessionid=<redacted:len=32>,nginx/1.25.5,—,—,"Accept, Cookie",DENY,nosniff,same-origin,same-origin
+JWT,/jwt/api/protected,200,Bearer <redacted:len=231>,nginx/1.25.5,—,—,Accept,DENY,nosniff,same-origin,same-origin
+OAuth 2.0/OIDC,/oauth2/api/protected/,200,Bearer <redacted:len=1074>,nginx/1.25.5,—,—,Accept,DENY,nosniff,same-origin,same-origin

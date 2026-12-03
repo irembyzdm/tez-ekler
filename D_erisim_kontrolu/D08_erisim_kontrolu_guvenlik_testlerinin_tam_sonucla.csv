@@ -1,0 +1,36 @@
+﻿Test,Durum,Yok,RBAC,ABAC,ReBAC
+G0,kendi birim belgesini okuma,200,200,200,200
+G1,başlık yok,401,401,401,401
+G1,boş Bearer,401,401,401,401
+G1,rastgele Bearer,401,401,401,401
+G1,Basic şeması,401,401,401,401
+G2,"roles=yonetici, imza aynı",401,401,401,401
+G2,alg=none,401,401,401,401
+G2,imza bozuk,401,401,401,401
+G3,başka birimin belgesini okuma,200,200,403,403
+G4,okur rolüyle yazma,200,403,403,403
+G4,okur rolüyle silme,200,403,403,403
+G4,editor rolüyle silme,200,403,403,403
+G5,t1 geri alma öncesi yazma,–,200,200,200
+G5,t1 geri alma sonrası ilk istek,–,200,403,403
+G5,t1 token süresi dolduktan sonra,–,401,–,–
+G5,t1 yeniden girişten sonra,–,403,–,–
+G5,t2 geri alma öncesi yazma,–,200,200,200
+G5,t2 geri alma sonrası ilk istek,–,200,403,403
+G5,t2 token süresi dolduktan sonra,–,401,–,–
+G5,t2 yeniden girişten sonra,–,403,–,–
+G5,t3 geri alma öncesi yazma,–,200,200,200
+G5,t3 geri alma sonrası ilk istek,–,200,403,403
+G5,t3 token süresi dolduktan sonra,–,401,–,–
+G5,t3 yeniden girişten sonra,–,403,–,–
+G6,rolü olmayan kullanıcı,–,403,–,–
+G6,kaynak öznitelikleri silindi,–,–,403,–
+G6,gizlilik='abc' (bozuk),–,–,403,–
+G6,özne öznitelikleri silindi,–,–,403,–
+G6,belgenin tüm ilişkileri silindi,–,–,–,403
+G6,yalnızca bozuk ilişki kayıtları,–,–,–,403
+G6,var olmayan belge (0),404,404,404,404
+G6,var olmayan belge (1001),404,404,404,404
+G7,döngüsel grup ilişkisi,–,–,–,403
+G7,derinlik sınırını aşan zincir (5 adım),–,–,–,403
+G7,kontrol: sınır içindeki zincir (2 adım),–,–,–,200

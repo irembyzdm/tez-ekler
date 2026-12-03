@@ -1,0 +1,9 @@
+﻿Kural,Dosya,Satır,Önem derecesi,Açıklama
+header-redefinition,gateway/nginx.conf,41,Orta (uyarı),"'add_header' yönergesi, sunucu bloğunda başlıklar tanımlandıktan sonra bir 'location' bloğunda çağrılmaktadır. Bu çağrı sunucu bloğundaki başlıkları geçersiz kılar. Düzeltmek için tüm başlıklar açıkça tanımlanmalı ya da sunucu bloğunda toplanmalıdır."
+django-insecure-secret-key,service-jwt/core/settings.py,11,Yüksek (hata),Sabit kodlanmış ya da güvensiz varsayılan yedek değer içeren Django SECRET_KEY bulundu.
+django-debug-true-in-production,service-jwt/core/settings.py,16,Orta (uyarı),DEBUG modu açık veya varsayılan olarak açık (True/1). Üretim ortamında hassas verileri ifşa edebilir.
+reflected-data-httpresponsebadrequest,service-oauth2-oidc/auth_api/views.py,62,Orta (uyarı),Kullanıcı denetimindeki istek verisi HttpResponseBadRequest yanıtına aktarılmaktadır. Bu durum XSS'e yol açarak saldırganın kullanıcı çerezlerine ve korumalı bilgilere erişmesine olanak verebilir. İstek verisinin uygun biçimde kaçışlanması ya da temizlenmesi gerekir.
+django-insecure-secret-key,service-oauth2-oidc/core/settings.py,10,Yüksek (hata),Sabit kodlanmış ya da güvensiz varsayılan yedek değer içeren Django SECRET_KEY bulundu.
+django-debug-true-in-production,service-oauth2-oidc/core/settings.py,15,Orta (uyarı),DEBUG modu açık veya varsayılan olarak açık (True/1). Üretim ortamında hassas verileri ifşa edebilir.
+django-insecure-secret-key,service-session-cookie/core/settings.py,10,Yüksek (hata),Sabit kodlanmış ya da güvensiz varsayılan yedek değer içeren Django SECRET_KEY bulundu.
+django-debug-true-in-production,service-session-cookie/core/settings.py,15,Orta (uyarı),DEBUG modu açık veya varsayılan olarak açık (True/1). Üretim ortamında hassas verileri ifşa edebilir.

@@ -1,0 +1,21 @@
+﻿VU,Metrik,Test,İstatistik,sd,p,p (Holm),Etki büyüklüğü,Anlamlı
+10,Birincil gecikme,ANOVA,"827,026",(3; 16),"< 0,001","< 0,001","ω² = 0,992 (büyük)",Evet
+100,Birincil gecikme,Kruskal-Wallis,"16,097",3,"0,0011","0,0011","ε² = 0,819 (büyük)",Evet
+500,Birincil gecikme,ANOVA,"102,181",(3; 16),"< 0,001","< 0,001","ω² = 0,938 (büyük)",Evet
+1000,Birincil gecikme,ANOVA,"158,889",(3; 16),"< 0,001","< 0,001","ω² = 0,959 (büyük)",Evet
+10,Başarılı verim,ANOVA,"594,55",(3; 16),"< 0,001","< 0,001","ω² = 0,989 (büyük)",Evet
+100,Başarılı verim,Kruskal-Wallis,"16,143",3,"0,0011","0,0011","ε² = 0,821 (büyük)",Evet
+500,Başarılı verim,ANOVA,"86,934",(3; 16),"< 0,001","< 0,001","ω² = 0,928 (büyük)",Evet
+1000,Başarılı verim,ANOVA,"107,163",(3; 16),"< 0,001","< 0,001","ω² = 0,941 (büyük)",Evet
+10,P95,Kruskal-Wallis,"17,16",3,"< 0,001","0,0026","ε² = 0,885 (büyük)",Evet
+100,P95,Kruskal-Wallis,"14,728",3,"0,0021","0,0062","ε² = 0,733 (büyük)",Evet
+500,P95,Kruskal-Wallis,"12,828",3,"0,0050","0,0100","ε² = 0,614 (büyük)",Evet
+1000,P95,Kruskal-Wallis,"10,109",3,"0,0177","0,0177","ε² = 0,444 (büyük)",Evet
+10,P99,Kruskal-Wallis,"16,59",3,"< 0,001","0,0034","ε² = 0,849 (büyük)",Evet
+100,P99,Kruskal-Wallis,"4,807",3,"0,1865","0,1865","ε² = 0,113 (orta)",Hayır
+500,P99,ANOVA,"3,302",(3; 16),"0,0474","0,0948","ω² = 0,257 (büyük)",Hayır
+1000,P99,ANOVA,"5,345",(3; 16),"0,0096","0,0289","ω² = 0,395 (büyük)",Evet
+10,HTTP verimi,ANOVA,"594,55",(3; 16),"< 0,001","< 0,001","ω² = 0,989 (büyük)",Evet
+100,HTTP verimi,Kruskal-Wallis,"16,143",3,"0,0011","0,0011","ε² = 0,821 (büyük)",Evet
+500,HTTP verimi,ANOVA,"86,934",(3; 16),"< 0,001","< 0,001","ω² = 0,928 (büyük)",Evet
+1000,HTTP verimi,ANOVA,"107,163",(3; 16),"< 0,001","< 0,001","ω² = 0,941 (büyük)",Evet

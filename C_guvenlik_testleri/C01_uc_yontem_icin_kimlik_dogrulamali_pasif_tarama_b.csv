@@ -1,0 +1,19 @@
+﻿Kimlik doğrulama yöntemi,Eklenti no,Bulgu adı,Risk,Güven,Örnek sayısı,CWE,WASC
+Session-Cookie,10038,Content Security Policy (CSP) Header Not Set,Orta,Yüksek,4,693,15
+Session-Cookie,90004,Cross-Origin-Resource-Policy Header Missing or Invalid,Düşük,Orta,1,693,14
+Session-Cookie,10009,In Page Banner Information Leak,Düşük,Yüksek,4,497,13
+Session-Cookie,10063,Permissions Policy Header Not Set,Düşük,Orta,5,693,15
+Session-Cookie,10036,"Server Leaks Version Information via ""Server"" HTTP Response Header Field",Düşük,Yüksek,5,497,13
+Session-Cookie,10049,Storable and Cacheable Content,Bilgi,Orta,5,524,13
+JWT,10038,Content Security Policy (CSP) Header Not Set,Orta,Yüksek,5,693,15
+JWT,90004,Cross-Origin-Resource-Policy Header Missing or Invalid,Düşük,Orta,1,693,14
+JWT,10009,In Page Banner Information Leak,Düşük,Yüksek,4,497,13
+JWT,10063,Permissions Policy Header Not Set,Düşük,Orta,5,693,15
+JWT,10036,"Server Leaks Version Information via ""Server"" HTTP Response Header Field",Düşük,Yüksek,5,497,13
+JWT,10049,Non-Storable Content,Bilgi,Orta,5,524,13
+OAuth 2.0/OIDC (PKCE),10038,Content Security Policy (CSP) Header Not Set,Orta,Yüksek,4,693,15
+OAuth 2.0/OIDC (PKCE),90004,Cross-Origin-Resource-Policy Header Missing or Invalid,Düşük,Orta,1,693,14
+OAuth 2.0/OIDC (PKCE),10009,In Page Banner Information Leak,Düşük,Yüksek,5,497,13
+OAuth 2.0/OIDC (PKCE),10063,Permissions Policy Header Not Set,Düşük,Orta,5,693,15
+OAuth 2.0/OIDC (PKCE),10036,"Server Leaks Version Information via ""Server"" HTTP Response Header Field",Düşük,Yüksek,5,497,13
+OAuth 2.0/OIDC (PKCE),10049,Non-Storable Content,Bilgi,Orta,5,524,13

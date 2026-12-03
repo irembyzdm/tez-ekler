@@ -1,0 +1,81 @@
+﻿VU,Düzey,Metrik,W,p,Sonuç
+10,Yok,Birincil gecikme,"0,8622","0,2363",Normal
+10,Yok,Başarılı verim,"0,946","0,7085",Normal
+10,Yok,P95,"0,684","0,0065",Normal değil
+10,Yok,P99,"0,8835","0,3254",Normal
+10,Yok,HTTP verimi,"0,946","0,7085",Normal
+10,RBAC,Birincil gecikme,"0,9883","0,9733",Normal
+10,RBAC,Başarılı verim,"0,9474","0,7186",Normal
+10,RBAC,P95,"0,881","0,3140",Normal
+10,RBAC,P99,"0,9556","0,7773",Normal
+10,RBAC,HTTP verimi,"0,9474","0,7186",Normal
+10,ABAC,Birincil gecikme,"0,97","0,8752",Normal
+10,ABAC,Başarılı verim,"0,9865","0,9661",Normal
+10,ABAC,P95,"0,5522","< 0,001",Normal değil
+10,ABAC,P99,"0,7667","0,0422",Normal değil
+10,ABAC,HTTP verimi,"0,9865","0,9661",Normal
+10,ReBAC,Birincil gecikme,"0,8426","0,1721",Normal
+10,ReBAC,Başarılı verim,"0,9305","0,6000",Normal
+10,ReBAC,P95,"0,5522","< 0,001",Normal değil
+10,ReBAC,P99,"0,8835","0,3254",Normal
+10,ReBAC,HTTP verimi,"0,9305","0,6000",Normal
+100,Yok,Birincil gecikme,"0,8299","0,1388",Normal
+100,Yok,Başarılı verim,"0,844","0,1762",Normal
+100,Yok,P95,"0,7711","0,0461",Normal değil
+100,Yok,P99,"0,7791","0,0542",Normal
+100,Yok,HTTP verimi,"0,844","0,1762",Normal
+100,RBAC,Birincil gecikme,"0,8468","0,1845",Normal
+100,RBAC,Başarılı verim,"0,8365","0,1554",Normal
+100,RBAC,P95,"0,8867","0,3408",Normal
+100,RBAC,P99,"0,7973","0,0770",Normal
+100,RBAC,HTTP verimi,"0,8365","0,1554",Normal
+100,ABAC,Birincil gecikme,"0,8452","0,1798",Normal
+100,ABAC,Başarılı verim,"0,8177","0,1122",Normal
+100,ABAC,P95,"0,9076","0,4532",Normal
+100,ABAC,P99,"0,8395","0,1637",Normal
+100,ABAC,HTTP verimi,"0,8177","0,1122",Normal
+100,ReBAC,Birincil gecikme,"0,6726","0,0048",Normal değil
+100,ReBAC,Başarılı verim,"0,6732","0,0049",Normal değil
+100,ReBAC,P95,"0,7387","0,0233",Normal değil
+100,ReBAC,P99,"0,5886","< 0,001",Normal değil
+100,ReBAC,HTTP verimi,"0,6732","0,0049",Normal değil
+500,Yok,Birincil gecikme,"0,8168","0,1103",Normal
+500,Yok,Başarılı verim,"0,8288","0,1363",Normal
+500,Yok,P95,"0,7984","0,0786",Normal
+500,Yok,P99,"0,8414","0,1688",Normal
+500,Yok,HTTP verimi,"0,8288","0,1363",Normal
+500,RBAC,Birincil gecikme,"0,9312","0,6047",Normal
+500,RBAC,Başarılı verim,"0,9343","0,6262",Normal
+500,RBAC,P95,"0,8414","0,1687",Normal
+500,RBAC,P99,"0,8396","0,1639",Normal
+500,RBAC,HTTP verimi,"0,9343","0,6262",Normal
+500,ABAC,Birincil gecikme,"0,8586","0,2232",Normal
+500,ABAC,Başarılı verim,"0,8676","0,2568",Normal
+500,ABAC,P95,"0,7674","0,0428",Normal değil
+500,ABAC,P99,"0,9269","0,5757",Normal
+500,ABAC,HTTP verimi,"0,8676","0,2568",Normal
+500,ReBAC,Birincil gecikme,"0,9582","0,7951",Normal
+500,ReBAC,Başarılı verim,"0,9436","0,6918",Normal
+500,ReBAC,P95,"0,8911","0,3626",Normal
+500,ReBAC,P99,"0,8731","0,2792",Normal
+500,ReBAC,HTTP verimi,"0,9436","0,6918",Normal
+1000,Yok,Birincil gecikme,"0,825","0,1276",Normal
+1000,Yok,Başarılı verim,"0,815","0,1067",Normal
+1000,Yok,P95,"0,7671","0,0425",Normal değil
+1000,Yok,P99,"0,889","0,3522",Normal
+1000,Yok,HTTP verimi,"0,815","0,1067",Normal
+1000,RBAC,Birincil gecikme,"0,8968","0,3926",Normal
+1000,RBAC,Başarılı verim,"0,9003","0,4114",Normal
+1000,RBAC,P95,"0,8901","0,3575",Normal
+1000,RBAC,P99,"0,8663","0,2519",Normal
+1000,RBAC,HTTP verimi,"0,9003","0,4114",Normal
+1000,ABAC,Birincil gecikme,"0,9571","0,7879",Normal
+1000,ABAC,Başarılı verim,"0,9434","0,6901",Normal
+1000,ABAC,P95,"0,853","0,2040",Normal
+1000,ABAC,P99,"0,9195","0,5265",Normal
+1000,ABAC,HTTP verimi,"0,9434","0,6901",Normal
+1000,ReBAC,Birincil gecikme,"0,7898","0,0667",Normal
+1000,ReBAC,Başarılı verim,"0,8592","0,2253",Normal
+1000,ReBAC,P95,"0,9201","0,5309",Normal
+1000,ReBAC,P99,"0,8313","0,1423",Normal
+1000,ReBAC,HTTP verimi,"0,8592","0,2253",Normal
